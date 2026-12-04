@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this version of the paper and verification artifacts."
+title: "The Unrestricted Boolean Multiplicative Complexity of Multiplication in GF(16)"
+version: "1.0"
+authors:
+  - family-names: "Bando"
+    given-names: "Nao"
+    email: "nao.bando2026@gmail.com"
+keywords:
+  - "multiplicative complexity"
+  - "finite field multiplication"
+  - "Boolean circuits"
+  - "Lean"

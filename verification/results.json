@@ -1,0 +1,23 @@
+{
+  "theorem": "GF16.exact_nine",
+  "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "modules_compiled_and_replayed": 5035,
+  "full_source_build_succeeded": true,
+  "source_archive_sha256": "db97b05d5112f60829285e0204829f2565b186ba87f248e7aa8558f15c922000",
+  "exact_minimum_source_sha256": "85aae7701e8a699b407a167bef024ba5c5ca1a2b122cfde55d05737739ae64c8",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "standalone_export_sha256": "8a8b69fba132e79d19390fa3d17dc3e3715a5272b575a5115639e632fedbafd2",
+  "standalone_export_bytes": 409793390,
+  "standalone_kernel_result": "Lean default kernel accepts the solution",
+  "edition_check": {
+    "verified_existing_dependency_modules": 5034,
+    "newly_compiled_and_replayed": [
+      "ExactMinimum"
+    ],
+    "standalone_evidence": "Previous successful replay of the identical export."
+  }
+}
