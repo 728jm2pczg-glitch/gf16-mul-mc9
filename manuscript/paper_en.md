@@ -1,7 +1,7 @@
 ---
 title: 'The Unrestricted Boolean Multiplicative Complexity of Multiplication in GF(16)'
 subtitle: 'A Lean proof by affine restrictions and exact gate budgets'
-date: 'Version 1.0 · 4 December 2026'
+date: 'Version 1.0.1 · 4 December 2026'
 lang: en
 ---
 
@@ -98,7 +98,11 @@ Checked maps transfer this exclusion from 118 representative domains to all 8,96
 
 # 7. Reproducing the verification
 
-The final theorem is `GF16.exact_nine` in `ExactMinimum.lean`. Read its statement alongside the definitions in `Circuit.lean`. Both checks below run offline after toolchain setup. Start in the extracted distribution directory with Lean 4.36.0 (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`). Set `LEAN_BIN` to the actual directory containing both executables.
+The final theorem is `GF16.exact_nine` in `ExactMinimum.lean`. Read its statement alongside the definitions in `Circuit.lean`. The complete bundle, `GF16-AND9-v1.0.1-archive.zip`, includes the exported proof. The smaller source distribution omits the export. Download the complete bundle from the release page below.
+
+[https://github.com/728jm2pczg-glitch/gf16-mul-mc9/releases/tag/v1.0.1](https://github.com/728jm2pczg-glitch/gf16-mul-mc9/releases/tag/v1.0.1)
+
+Both checks run offline after toolchain setup. Start in the extracted distribution directory with Lean 4.36.0 (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`). Set `LEAN_BIN` to the actual directory containing both executables.
 
 ~~~sh
 LEAN_BIN=/path/to/lean-4.36.0/bin
@@ -123,7 +127,9 @@ The verifier checks source hashes, builds in dependency order and runs `leanchec
   verification/exact-nine.ndjson
 ~~~
 
-Success gives exit code 0 and `Lean default kernel accepts the solution`. All 5,035 proof modules have been compiled and individually replayed in the kernel. The final theorem depends on the standard Lean axioms `propext`, `Classical.choice` and `Quot.sound`.
+An earlier standalone replay of this export returned exit code 0 and `Lean default kernel accepts the solution`.
+
+By version 1.0, all 5,035 modules had cumulatively passed compilation and individual kernel replay. During preparation of version 1.0, we checked the existing results for 5,034 dependencies and recompiled and replayed the final module, `ExactMinimum`. For version 1.0.1 we compared SHA-256 digests and confirmed that the proof source archive and export were identical to those in version 1.0. The final theorem depends on the standard Lean axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 The SHA-256 digests, in the order `exact-nine-sources.zip`, `exact-nine.ndjson`, are
 

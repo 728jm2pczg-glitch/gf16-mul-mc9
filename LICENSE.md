@@ -1,4 +1,4 @@
-# Licenses for version 1.0
+# Licenses for version 1.0.1
 
 Copyright © 2026 Nao Bando (坂東 尚), to the extent that copyright applies to the author's contributions.
 

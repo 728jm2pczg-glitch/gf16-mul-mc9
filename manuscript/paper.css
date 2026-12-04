@@ -1,6 +1,6 @@
 @page {size:A4;margin:20mm 23mm 19mm;
  @top-left {content:"RUNNING";color:#606365;font:8pt LANGFONT;vertical-align:bottom;padding-bottom:3.4mm}
- @top-right {content:"1.0";color:#606365;font:8pt Georgia;vertical-align:bottom;padding-bottom:3.4mm}
+ @top-right {content:"1.0.1";color:#606365;font:8pt Georgia;vertical-align:bottom;padding-bottom:3.4mm}
  @bottom-center{content:counter(page);font:9pt Georgia;color:#52575a;vertical-align:top;padding-top:3mm} }
 @page:first { @top-left {content:none} @top-right {content:none} }
 *{box-sizing:border-box}body{margin:0 auto;font-family:LANGFONT;font-size:BODYSIZE;line-height:LEADING;color:#191c1e;max-width:164mm;font-kerning:normal}

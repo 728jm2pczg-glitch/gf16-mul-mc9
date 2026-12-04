@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Cite this version of the paper and verification artifacts."
 title: "The Unrestricted Boolean Multiplicative Complexity of Multiplication in GF(16)"
-version: "1.0"
+version: "1.0.1"
 authors:
   - family-names: "Bando"
     given-names: "Nao"

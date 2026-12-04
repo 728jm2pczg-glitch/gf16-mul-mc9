@@ -31,6 +31,6 @@ const ja=meta.lang.startsWith('ja');
 const style=fs.readFileSync(new URL('paper.css',import.meta.url),'utf8').replaceAll('LANGFONT',ja?'"Hiragino Mincho ProN","YuMincho",serif':'Georgia,"Times New Roman",serif').replace('RUNNING',ja?'GF(16) 乗算の非制限ブール乗法複雑性':'Multiplicative complexity of multiplication in GF(16)').replace('BODYSIZE',ja?'10.1pt':'10.8pt').replace('LEADING',ja?'1.68':'1.46');
 const titleHTML=ja ? esc(meta.title).replace('における','における<br>') : esc(meta.title);
 const refBlock=html.replace(/(<h1>(?:References|参考文献)<\/h1>[\s\S]*)$/, '<section class="references">$1</section>');
-const contents='<!doctype html><html lang="'+esc(meta.lang)+'"><head><meta charset="utf-8"><title>'+esc(meta.title)+' · 1.0</title><style>'+styles+'\n'+style+'</style></head><body><header><h1>'+titleHTML+'</h1><div class="sub">'+esc(meta.subtitle??'')+'</div><div class="date">'+esc(meta.date??'')+'</div></header><main>'+refBlock+'</main></body></html>';
+const contents='<!doctype html><html lang="'+esc(meta.lang)+'"><head><meta charset="utf-8"><title>'+esc(meta.title)+' · 1.0.1</title><style>'+styles+'\n'+style+'</style></head><body><header><h1>'+titleHTML+'</h1><div class="sub">'+esc(meta.subtitle??'')+'</div><div class="date">'+esc(meta.date??'')+'</div></header><main>'+refBlock+'</main></body></html>';
 fs.writeFileSync(output,contents);
 console.log(input,meta.lang,maths.length+' formulas',Buffer.byteLength(contents)+' bytes');

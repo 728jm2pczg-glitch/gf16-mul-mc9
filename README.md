@@ -1,6 +1,6 @@
 # Multiplication in GF(16) requires exactly nine AND gates
 
-**Nao Bando (坂東 尚) · Independent Researcher · Version 1.0**
+**Nao Bando (坂東 尚) · Independent Researcher · Version 1.0.1**
 
 Email for correspondence · [nao.bando2026@gmail.com](mailto:nao.bando2026@gmail.com)
 
@@ -33,7 +33,7 @@ python3 -I -B verification/verify-exact.py \
 
 A successful run prints `Verified all 5035 modules, including ExactMinimum` and writes `local-build/verification.json`. Each module must pass compilation and individual kernel replay. Inspect `local-build/source/ExactMinimum.lean`, its imports and `local-build/logs/ExactMinimum.compile.log` for the final statement and reported axioms. After an interruption, rerun the same command with `--resume` using your own build directory.
 
-**Standalone kernel check.** In the complete artifact bundle, the exported theorem and its dependencies are in `verification/exact-nine.ndjson` (409,793,390 bytes). The smaller source distribution omits this file. Download the complete bundle from the [version 1.0 release](https://github.com/728jm2pczg-glitch/gf16-mul-mc9/releases/tag/v1.0) for this route. The recorded check on Apple Silicon took about 179 minutes.
+**Standalone kernel check.** In the complete artifact bundle, the exported theorem and its dependencies are in `verification/exact-nine.ndjson` (409,793,390 bytes). The smaller source distribution omits this file. Download the complete bundle from the [version 1.0.1 release](https://github.com/728jm2pczg-glitch/gf16-mul-mc9/releases/tag/v1.0.1) for this route. The recorded check on Apple Silicon took about 179 minutes.
 
 ```sh
 "$LEAN_BIN/leanchecker" --from-export verification/exact-nine.ndjson
